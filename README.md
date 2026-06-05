@@ -1,1 +1,1 @@
-# useless-game
+# zombie-game
